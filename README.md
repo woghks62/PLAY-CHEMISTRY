@@ -15,6 +15,7 @@
 | 플랫폼 | Meta Quest 3 |
 | XR | XR Interaction Toolkit, OpenXR |
 | 형상 관리 | Unity Version Control (Plastic SCM) |
+| 프로젝트 | 2025 가상융합서비스 개발자 경진대회 출품작 |
 
 ## 프로젝트 소개
 
